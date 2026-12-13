@@ -30,7 +30,7 @@
     "react-native-screens": "~4.1.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@babel/core": "^7.29.19"
   },
   "private": true
 }
